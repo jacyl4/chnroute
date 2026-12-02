@@ -106,6 +106,7 @@ apple.co.kr
 appl-e.com
 apple.com
 apple.com.af
+apple.com.akadns.net
 apple.com.au
 apple.com.bo
 apple.com.br
@@ -114,6 +115,7 @@ apple.com.co
 applecom.com
 apple.com.de
 apple.com.do
+apple.com.edgekey.net
 apple.com.gr
 apple.com.gy
 apple.com.jm
@@ -356,6 +358,7 @@ applestore.sg
 apple-store.wang
 applestore.wang
 apple-studies.com
+apple-support.akadns.net
 applesurveys.com
 appleswift.com
 appletaiwan.com
@@ -723,6 +726,7 @@ casquemonsterbeats.com
 casquesbeatsaudio.com
 catalina.hk
 cdn-apple.com
+cdn-apple.com.akadns.net
 cheapbagshoes.com
 cheapbeats365.com
 cheapbeats4sale.net
@@ -924,7 +928,6 @@ full:aod-ssl.itunes.apple.com
 full:api-edge.apps.apple.com
 full:appldnld.apple.com
 full:appldnld.g.aaplimg.com
-full:apple.com.akadns.net
 full:appleid.cdn-apple.com
 full:apple-tv-plus-press.apple.com
 full:appleworldwidedeveloper.hb-api.omtrdc.net
@@ -974,7 +977,6 @@ full:cn-smp-paymentservices.apple.com
 full:communities.apple.com
 full:configuration.apple.com
 full:configuration.apple.com.akadns.net
-full:configuration-lb.ls-apple.com.akadns.net
 full:configuration.ls.apple.com
 full:crl.apple.com
 full:crl-lb.apple.com.akadns.net
@@ -1089,7 +1091,6 @@ full:podcasts.itunes.apple.com
 full:probe.siri.apple.com
 full:prod-support.apple-support.akadns.net
 full:publicassets.cdn-apple.com
-full:push-apple.com.akadns.net
 full:radio.itunes.apple.com
 full:s1.mzstatic.com
 full:s2.mzstatic.com
@@ -1156,7 +1157,6 @@ full:weather-map2.apple.com
 full:weather-map.apple.com
 full:www.apple.com
 full:www.apple.com.edgekey.net.globalredir.akadns.net
-full:www-cdn.icloud.com.akadns.net
 full:www.support.apple.com
 full:xp.apple.com
 fundaiphone5s.com
@@ -1206,7 +1206,9 @@ icloudbox.net
 icloudbrowser.net
 icloud.ch
 icloud.com
+icloud.com.akadns.net
 icloud.com.cn
+icloud.com.edgekey.net
 icloud-content.com
 icloud-content.com.cn
 icloud.de
@@ -1434,6 +1436,7 @@ livephotos.tv
 lojaiphone.com.br
 lovebeatsdr.com
 lovemarca.com
+ls-apple.com.akadns.net
 macappsto.re
 macbookair.cn
 macbookair.co.kr
@@ -1581,6 +1584,7 @@ onlineapplestore.com
 onlinemonsterbeatsonsale.com
 onlyiphone5case.com
 onsalekey.com
+origin-apple.com.akadns.net
 oscdn.apple.com
 osrecovery.apple.com
 outletbeatsshop.com
@@ -1595,6 +1599,7 @@ powerbook.eu
 promonsterbeatsbydre.com
 prostudiobeatscybersale.com
 pullstring.net
+push-apple.com.akadns.net
 quatrowireless.com
 quicktime.cc
 quicktime.com

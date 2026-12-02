@@ -1,4 +1,5 @@
 100classicbooks.com
+123u.com
 17173cdn.com
 17173.com
 1ycdn.com
@@ -53,6 +54,7 @@
 71acg.com
 71acg.net
 7k7k.com
+7road.com
 9game.cn
 9xgame.com
 abdf002.com
@@ -436,6 +438,7 @@ honkaistarrail.com
 hoyolab.com
 hoyo.link
 hoyoverse.com
+huanle.com
 humancoexperience.com
 humblebundle.com
 hutpromos.com
@@ -454,6 +457,7 @@ jiaoyimao.com
 joinsquad.com
 joyjoy.net
 juequling.com
+juwan.com
 kgisystems.com
 king.com
 kirbysepicyarn.com
@@ -473,6 +477,7 @@ konami.org
 konamisportsclub.jp
 konamistyle.jp
 kraftonde.com
+ku25.com
 kyurem.com
 langrenclub.com
 laohu.com
@@ -494,6 +499,7 @@ ledu.com
 legendofzelda.cn
 legendofzelda.com.cn
 leyuansu.com
+lezi.com
 limbuscompanyapi.com
 limbuscompanycdn.org
 limbuscompany.global
@@ -511,6 +517,7 @@ lolstatic.com
 lolusercontent.com
 longtugame.com
 lordofultima.com
+lovengame.com
 loverslab.com
 lowiro.com
 lpl.com.cn
@@ -801,6 +808,8 @@ rsg.ms
 rsg.sc
 rstatic.net
 ruinedking.com
+ruyi.cn
+sanguosha.cn
 sanguosha.com
 sdo.com
 seagroup.com
@@ -968,6 +977,7 @@ vrzwk.com
 vrzwk.net
 vrzwk.top
 wahlap.net
+wan.com
 wanmei.com
 wanwan4399.com
 wargaming.com
@@ -1048,6 +1058,7 @@ yjwujian.cn
 ylands.com
 ynoproject.net
 yogify.com
+yokagames.com
 yokaverse.com
 yoshisnewisland.com
 yostar.cn
@@ -1066,6 +1077,8 @@ yysls.cn
 zenlesszonezero.com
 zhuoyou.com
 zjshulong.com
+ztgame.com
+zt-g.com
 zx.com
 zynga.com
 zyngaplayersupport.com
