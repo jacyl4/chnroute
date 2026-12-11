@@ -5062,6 +5062,7 @@ add dst-address=156.107.170.0/24 action=lookup table=CT
 add dst-address=156.107.179.0/24 action=lookup table=CT
 add dst-address=156.107.181.0/24 action=lookup table=CT
 add dst-address=156.154.62.0/23 action=lookup table=CT
+add dst-address=156.224.128.0/19 action=lookup table=CT
 add dst-address=156.232.9.0/24 action=lookup table=CT
 add dst-address=156.232.10.0/23 action=lookup table=CT
 add dst-address=156.237.104.0/23 action=lookup table=CT
