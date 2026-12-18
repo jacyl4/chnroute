@@ -917,6 +917,7 @@ full:amp-api.apps.apple.com
 full:amp-api-edge.apps.apple.com
 full:amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 full:amp-api-edge-lb.itunes-apple.com.akadns.net
+full:amp-api-edge.media.apple.com
 full:amp-api-edge.music.apple.com
 full:amp-api.media.apple.com
 full:amp-api.music.apple.com
@@ -929,7 +930,6 @@ full:api-edge.apps.apple.com
 full:appldnld.apple.com
 full:appldnld.g.aaplimg.com
 full:appleid.cdn-apple.com
-full:apple-tv-plus-press.apple.com
 full:appleworldwidedeveloper.hb-api.omtrdc.net
 full:appleworldwidedeveloper.sc.omtrdc.net
 full:apps.apple.com
@@ -1017,8 +1017,6 @@ full:gspe85-cn-ssl.ls.apple.com
 full:guzzoni.apple.com
 full:guzzoni-apple-com.v.aaplimg.com
 full:guzzoni.smoot.apple.com
-full:hls-amt.itunes.apple.com
-full:hls.itunes.apple.com
 full:iadsdk.apple.com
 full:images.apple.com.edgekey.net.globalredir.akadns.net
 full:inappcheck-cn.itunes-apple.com.akadns.net
@@ -1097,6 +1095,7 @@ full:s2.mzstatic.com
 full:s3.mzstatic.com
 full:s4.mzstatic.com
 full:s5.mzstatic.com
+full:sandbox.itunes.apple.com
 full:se2.itunes.apple.com
 full:search.itunes.apple.com
 full:se-edge.itunes.apple.com
@@ -1141,13 +1140,11 @@ full:tf-feedback.itunes.apple.com
 full:tj-pod1-smp-device.apple.com
 full:tj-pod2-smp-device.apple.com
 full:tj-pod3-smp-device.apple.com
-full:tv.applemusic.com
 full:universal-activity-service.itunes.apple.com
 full:updates.cdn-apple.com
 full:updates-http.cdn-apple.com
 full:updates-http.cdn-apple.com.akadns.net
 full:upp.itunes.apple.com
-full:uts-api.itunes.apple.com
 full:valid.apple.com
 full:valid.origin-apple.com.akadns.net
 full:weather-data.apple.com
