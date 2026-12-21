@@ -76,6 +76,7 @@ anticheatexpert.com
 apexlegends.com
 appeeres.com
 arcaea.cn
+arcane.com
 arcraiders.com
 arknights.com
 arknights.com.cn
@@ -87,6 +88,7 @@ artstorm.com
 astral-vector.com
 awayoutgame.com
 ayudanintendo.com
+bandletale.com
 battlebreakers.com
 battlecare.net
 battlefield1943.com
@@ -169,6 +171,7 @@ client-update.queniuqe.com
 cncrivals.com
 codm.com
 commandandconquer.com
+competetft.com
 conquerwithcharacter.com
 convrgencegame.com
 cowlevel.net
@@ -259,6 +262,7 @@ electronicarts.com
 electronicarts.fr
 embark.games
 embark-studios.com
+emea-competitiveops.com
 enlisted.net
 epicgamescdn.com
 epicgames.com
@@ -337,6 +341,7 @@ full:osu.ppy.sh
 full:prd-priconne-redive.akamaized.net
 full:prodforza.blob.core.windows.net
 full:pubg1.battleye.com
+full:riotgamespatcher-a.akamaihd.net
 full:robloxcorp.s.llnwi.net
 full:roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
 full:roblox-poc.global.ssl.fastly.net
@@ -457,6 +462,7 @@ heroesofdragonage.com
 heroesofthestorm.com
 heroesports.com
 herogame.com
+hextechmayhem.com
 hgto.cc
 highmoonstudios.com
 historyofdota.com
@@ -746,6 +752,8 @@ playhearthstone.com
 playnintendo.com
 playoverwatch.com
 playparagon.com
+playriftbound.com
+playruneterra.com
 playstation
 playstation.com
 playstation.net
@@ -811,6 +819,7 @@ rbx.com
 rbxinfra.net
 rbxlabs.com
 rbxtrk.com
+rdatasrv.net
 reachthefinals.com
 realcybertron.com
 realityscan.com
@@ -821,20 +830,27 @@ regexp:^.+-mihayo.akamaized.net$
 renovacionxboxlive.com
 resellablue.com
 resella.jp
+rgmerch.io
 rgpub.io
+riotcdn.com
 riotcdn.net
 riot.com
+riotesports.com
+riotesportsdata.com
 riotforgegames.com
 riotgames.co.kr
 riot-games.com
 riotgames.com
 riotgames.info
+riotgames.io
 riotgames.jp
 riotgames.net
 riotgames.tv
 riot.net
 riotpin.com
 riotpoints.com
+riotsports.com
+riot-store.co.kr
 rmwxgame.com
 roadblocks.com
 roblocks.com
@@ -919,6 +935,7 @@ snk-corp.info
 snkesports.com
 snkplaymore.info
 solidstate.com
+songofnunu.com
 sonyentertainmentnetwork.com
 spearhead.kr
 speedhunters.com
@@ -1008,8 +1025,10 @@ taptap.com
 taptapdada.com
 tarkov.com
 tcfmglobal.com
+teamfighttactics.com
 teamneedforspeed.com
 tellmewhygame.com
+tellstones.com
 tencent-gcloud.com
 tencentstart.com
 testplus.cn
@@ -1021,6 +1040,7 @@ tgprocs.net
 tgpro.top
 thedreadwolfrises.com
 thelegendarystarfy.com
+themageseeker.com
 themisweeps.com
 thesims3.com
 thesims4.com
@@ -1060,6 +1080,7 @@ unrealtournament.com
 uo.com
 uoherald.com
 uplay.com
+valorantesports.com
 valve.net
 valvesoftware.com
 videoxiaoyouxi.com
@@ -1102,6 +1123,7 @@ wiisportsresort.com
 wii-u.com
 wiiugamepad.com
 wiivc.net
+wildriftesports.com
 winegame.net
 wmsj.cn
 wmsjsteam.com
