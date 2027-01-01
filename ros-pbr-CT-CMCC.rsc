@@ -3605,7 +3605,6 @@ add dst-address=104.28.255.204/31 action=lookup table=CT
 add dst-address=104.28.255.206/32 action=lookup table=CT
 add dst-address=104.30.161.11/32 action=lookup table=CT
 add dst-address=104.44.213.0/31 action=lookup table=CT
-add dst-address=104.167.16.0/24 action=lookup table=CT
 add dst-address=104.192.108.0/23 action=lookup table=CT
 add dst-address=104.192.110.0/24 action=lookup table=CT
 add dst-address=104.212.68.57/32 action=lookup table=CT
